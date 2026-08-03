@@ -1,7 +1,15 @@
 export const ROUTES = {
   HOME: "/",
+  JOBS: "/jobs",
+  COMPANIES: "/companies",
+  CAREER_TIPS: "/career-tips",
+  ABOUT: "/about",
+  CONTACT: "/contact",
   LOGIN: "/login",
   REGISTER: "/register",
-  JOBS: "/jobs",
   PROFILE: "/profile",
+  APPLIED_JOBS: "/profile/applied-jobs",
+  SAVED_JOBS: "/profile/saved-jobs",
+  SETTINGS: "/profile/settings",
+  NOTIFICATIONS: "/notifications",
 };
